@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #0a0f1f, #02040a 70%);
+  color: #e5e7eb;
+}
+
+/* HERO */
+.hero {
+  height: 65vh;
+  background:
+    linear-gradient(to bottom, rgba(0,0,0,.4), rgba(2,4,10,.95)),
+    url("https://images.unsplash.com/photo-1549921296-3ccec9d5f3b1");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3.2rem;
+  letter-spacing: 4px;
+  color: #fff;
+  text-shadow: 0 0 15px rgba(255,80,0,.9);
+  animation: warEntry 1s ease;
+}
+
+.hero p {
+  margin-top: 10px;
+  color: #fb923c;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* CARDS */
+.card {
+  background: linear-gradient(180deg, #0b0f19, #02040a);
+  border: 1px solid rgba(255,100,0,.3);
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0 0 20px rgba(255,80,0,.2);
+  animation: cardDrop .8s ease forwards;
+}
+
+.card h2 {
+  color: #f97316;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+.card li {
+  margin-bottom: 6px;
+}
+
+.war {
+  border: 2px solid #f97316;
+  box-shadow: 0 0 30px rgba(255,80,0,.4);
+}
+
+.modes {
+  margin-top: 10px;
+  background: rgba(255,90,0,.08);
+  padding: 15px;
+  border-left: 4px solid #f97316;
+}
+
+.highlight {
+  background: rgba(255,90,0,.1);
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.pay {
+  color: #fb923c;
+  font-weight: bold;
+}
+
+/* BUTTONS */
+.buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  background: linear-gradient(135deg, #f97316, #ea580c);
+  color: #02040a;
+  padding: 14px 22px;
+  border: none;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  cursor: pointer;
+  box-shadow: 0 0 25px rgba(255,90,0,.6);
+  transition: .2s;
+}
+
+.btn:hover {
+  transform: scale(1.07);
+}
+
+.btn.outline {
+  background: transparent;
+  color: #f97316;
+  border: 2px solid #f97316;
+}
+
+/* PARTICIPANTS */
+.participants {
+  display: none;
+  margin-top: 15px;
+  background: #02040a;
+  border: 1px solid rgba(255,100,0,.3);
+  padding: 15px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #6b7280;
+}
+
+/* ANIMATIONS */
+@keyframes warEntry {
+  from {opacity:0; transform:translateY(-30px)}
+  to {opacity:1; transform:translateY(0)}
+}
+
+@keyframes cardDrop {
+  from {opacity:0; transform:translateY(40px)}
+  to {opacity:1; transform:translateY(0)}
+}
